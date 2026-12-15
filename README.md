@@ -1,4 +1,5 @@
 🎯 Aim
+
 To write a Python program to check whether the given number is even or odd using if...else statements.
 
 🧠 Algorithm
@@ -29,7 +30,9 @@ Thus the Python program to check whether the given number is even or odd using i
 
 
 Ex 1:Datatypes-Boolean Expression Evaluation in Python
+
 🎯 Aim
+
 To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False.
 
 🧠 Algorithm
@@ -64,5 +67,32 @@ Output
 
 
 Result
-Thus, to write a python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False is compiled and the output is verified successfully.t
+Thus, to write a python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False is compiled and the output is verified successfully.
+
+
+Datatypes-Character Literal in Python
+
+🎯 Aim
+
+To write a Python program that prints the characters 'T' and 'a' using character literals.
+
+🧠 Algorithm
+~~~
+Print the character 'T'.
+Print the character 'a'.
+
+char1='T'
+char2='a'
+print(char1)
+print(char2)
+~~~
+
+Output
+
+<img width="1126" height="276" alt="image" src="https://github.com/user-attachments/assets/e08770b0-ec4b-45b2-91c7-cb7005236f42" />
+
+
+Result
+
+Therefore to write a Python program that prints the characters 'T' and 'a' using character literals is compiled and the output is verified successfully.
 
